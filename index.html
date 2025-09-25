@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>The Tribal Hood — Rooted in Culture. Crafted with Purpose.</title>
+<meta name="description" content="The Tribal Hood - empowering tribal artisans by bringing authentic Sohrai-inspired products and forest goods to conscious buyers."/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "The Tribal Hood",
+  "url": "https://your-site.example",
+  "logo": "https://your-site.example/logo.svg",
+  "sameAs": []
+}
+</script>
+<style>
+  :root{
+    --bg:#f5ead3;        /* parchment */
+    --earth:#a0451f;     /* terracotta */
+    --accent:#c47a17;    /* warm gold */
+    --dark:#2d2219;      /* near-black brown */
+    --muted:#7a5a40;
+    --card:#fff8ef;
+    --radius:14px;
+  }
+
+  html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:var(--bg); color:var(--dark); -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;}
+  .container{max-width:1100px;margin:0 auto;padding:28px;}
+  header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:4px solid rgba(45,34,25,0.06)}
+  .brand{display:flex;align-items:center;gap:16px}
+  .logo{width:76px;height:76px;display:block}
+  h1.site-title{font-family:Merriweather, serif;font-size:22px;margin:0;color:var(--dark);letter-spacing:0.6px}
+  .tag{font-size:12px;color:var(--muted);margin-top:2px}
+  nav a{margin-left:18px;text-decoration:none;color:var(--dark);font-weight:600}
+  .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:36px 0}
+  .hero .panel{background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.2));padding:28px;border-radius:12px;box-shadow:0 8px 30px rgba(45,34,25,0.06)}
+  .kicker{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--accent);color:white;font-weight:700;font-size:12px}
+  .hero h2{font-family:Merriweather, serif;font-size:36px;margin:12px 0 8px}
+  .lead{color:var(--muted);line-height:1.6}
+  .cta{display:flex;gap:12px;margin-top:18px}
+  .btn{background:var(--dark);color:white;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600}
+  .btn.alt{background:transparent;border:2px solid var(--dark);color:var(--dark)}
+  /* Sohrai decorative vertical band */
+  .sohrai-band{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+  .sohrai{width:420px;height:320px;background:
+    linear-gradient(180deg, rgba(164,69,31,0.06) 0%, rgba(196,122,23,0.02) 100%),
+    url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320"><rect fill="%23f5ead3" width="100%" height="100%"/><g fill="%23a0451f" opacity="0.12"><circle cx="70" cy="60" r="16"/><rect x="30" y="130" width="360" height="8"/><path d="M20 220c10-30 60-40 100-30s120 10 160 0 90 10 120 40" /></g></svg>') center/cover no-repeat;border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,0.05)}
+  /* About */
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:36px 0}
+  .card{background:var(--card);padding:18px;border-radius:12px}
+  .card h3{font-family:Merriweather, serif;margin:0 0 8px}
+  .grid-products{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .product{display:flex;gap:12px;align-items:center;background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.0));padding:12px;border-radius:10px}
+  .p-thumb{width:72px;height:72px;border-radius:10px;background:linear-gradient(180deg, rgba(164,69,31,0.08), rgba(196,122,23,0.04));display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--dark)}
+  .p-title{font-weight:700}
+  /* Stories */
+  .stories{padding:32px 0}
+  .story-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .story{background:var(--card);padding:14px;border-radius:10px}
+  /* Join */
+  .join{display:flex;gap:18px;align-items:center;padding:28px 0}
+  .join form{display:flex;gap:10px;flex:1;align-items:center}
+  input[type=email]{flex:1;padding:12px;border-radius:8px;border:1px solid rgba(45,34,25,0.08)}
+  input[type=submit]{background:var(--earth);color:white;padding:12px 16px;border-radius:8px;border:0}
+  /* Footer */
+  footer{margin-top:30px;padding:28px 0;border-top:4px solid rgba(45,34,25,0.06);display:flex;justify-content:space-between;align-items:center}
+  .small{font-size:13px;color:var(--muted)}
+  /* responsive */
+  @media(max-width:980px){
+    .hero{grid-template-columns:1fr; text-align:center}
+    .sohrai{margin:0 auto}
+    .about{grid-template-columns:1fr}
+    .story-list{grid-template-columns:1fr}
+    .grid-products{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="container" role="document">
+  <header role="banner" aria-label="The Tribal Hood header">
+    <div class="brand">
+      <!-- Inline SVG logo: central red circle, black square, golden arrows -->
+      <svg class="logo" viewBox="0 0 200 200" role="img" aria-labelledby="logoTitle logoDesc">
+        <title id="logoTitle">The Tribal Hood logo</title>
+        <desc id="logoDesc">Symbolic square and radiating paths inspired by Sohrai art</desc>
+        <!-- background -->
+        <rect width="100%" height="100%" fill="transparent"/>
+        <!-- golden arrows (N,E,S,W) -->
+        <g fill="#c47a17" transform="translate(100,100)">
+          <path d="M0 -68 L10 -48 L-10 -48 Z" transform="scale(1.7) translate(0,-10)"/>
+          <path d="M68 0 L48 10 L48 -10 Z" transform="scale(1.5) translate(6,0)"/>
+          <path d="M0 68 L10 48 L-10 48 Z" transform="scale(1.7) translate(0,10)"/>
+          <path d="-68 0 L-48 10 L-48 -10 Z" transform="scale(1.5) translate(-6,0)"/>
+        </g>
+        <!-- black square -->
+        <g transform="translate(35,35) scale(0.6)">
+          <rect x="30" y="30" width="140" height="140" rx="6" fill="#1f1b1a"/>
+        </g>
+        <!-- inner white square -->
+        <rect x="70" y="70" width="60" height="60" fill="#f7efe6"/>
+        <!-- red center circle -->
+        <circle cx="100" cy="100" r="16" fill="#d9413e" />
+      </svg>
+      <div>
+        <div class="site-title">The Tribal Hood</div>
+        <div class="tag">Rooted in Culture. Crafted with Purpose.</div>
+      </div>
+    </div>
+
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#stories">Stories</a>
+      <a href="#join">Join</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main role="main" aria-labelledby="mainHeading">
+    <section class="hero" aria-labelledby="mainHeading">
+      <div class="panel">
+        <span class="kicker">Sohrai Heritage</span>
+        <h2 id="mainHeading">A platform for tribal creators, from forest to home.</h2>
+        <p class="lead">We partner directly with tribal artisans and forest communities to craft authentic products — wild honey, herbal foods, handcrafts, and cultural collections — while ensuring fair income, skills training and ecological stewardship.</p>
+        <div class="cta" role="group" aria-label="Primary calls to action">
+          <a class="btn" href="#products">Shop Wild Honey</a>
+          <a class="btn alt" href="#stories">Our Stories</a>
+        </div>
+      </div>
+
+      <aside class="sohrai-band" aria-hidden="true">
+        <div class="sohrai" role="img" aria-label="Decorative Sohrai art pattern"></div>
+      </aside>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="aboutHeading">
+      <div class="card" aria-hidden="false">
+        <h3 id="aboutHeading">Why The Tribal Hood?</h3>
+        <p class="lead">India's tribal communities carry centuries of knowledge — from Sohrai wall art to forest medicine. We build fair value chains, training programs, and direct market access so these creators earn, preserve their craft, and lead the cultural narrative.</p>
+        <ul>
+          <li>Direct sourcing & fair trade</li>
+          <li>Skill-building: design, hygiene, digital commerce</li>
+          <li>Traceability: QR tags linking each product to its maker</li>
+        </ul>
+      </div>
+
+      <div class="card" aria-hidden="false">
+        <h3>Quick Impact Snapshot</h3>
+        <div class="grid-products" role="list">
+          <div class="product" role="listitem"><div class="p-thumb">🍯</div><div><div class="p-title">Wild Forest Honey</div><small>Raw & seasonal</small></div></div>
+          <div class="product" role="listitem"><div class="p-thumb">🌾</div><div><div class="p-title">Millet Blends</div><small>Ancient grains</small></div></div>
+          <div class="product" role="listitem"><div class="p-thumb">🎨</div><div><div class="p-title">Sohrai Prints</div><small>Handcrafted art</small></div></div>
+          <div class="product" role="listitem"><div class="p-thumb">🪵</div><div><div class="p-title">Bamboo Kitchenware</div><small>Locally made</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" aria-labelledby="productsHeading" class="stories">
+      <h3 id="productsHeading" style="font-family:Merriweather, serif;font-size:22px;margin-bottom:12px">Featured Products</h3>
+      <div class="story-list" role="list">
+        <!-- Ten product cards as examples -->
+        <article class="story" role="listitem" aria-labelledby="p1">
+          <h4 id="p1">Wild Forest Honey — Sahibganj</h4>
+          <p>Raw, wild-harvested honey. Ethically collected by tribal honey-foragers.</p>
+        </article>
+
+        <article class="story" role="listitem" aria-labelledby="p2">
+          <h4 id="p2">Tribal Grain Blends</h4>
+          <p>Nutritious mixes (ragi, kodo, sani) sourced from tribal farms.</p>
+        </article>
+
+        <article class="story" role="listitem" aria-labelledby="p3">
+          <h4 id="p3">Sohrai Art Prints</h4>
+          <p>Traditional wall art digitally printed on premium paper & textiles.</p>
+        </article>
+
+        <article class="story" role="listitem" aria-labelledby="p4">
+          <h4 id="p4">Bamboo Kitchenware</h4>
+          <p>Hand-carved plates and spoons made with sustainable bamboo.</p>
+        </article>
+
+        <article class="story" role="listitem" aria-labelledby="p5">
+          <h4 id="p5">Plant-dyed Apparel</h4>
+          <p>Organic cotton apparel naturally dyed using forest botanicals.</p>
+        </article>
+
+        <article class="story" role="listitem" aria-labelledby="p6">
+          <h4 id="p6">Terracotta Tableware</h4>
+          <p>Hand-thrown clay goods preserving potter traditions.</p>
+        </article>
+
+        <article class="story" role="listitem" aria-labelledby="p7">
+          <h4 id="p7">Herbal Wellness Powders</h4>
+          <p>Local herbal blends for immunity & vitality.</p>
+        </article>
+
+        <article class="story" role="listitem" aria-labelledby="p8">
+          <h4 id="p8">Natural Skincare Oils</h4>
+          <p>Mahua, neem & turmeric-based cold-pressed oils.</p>
+        </article>
+
+        <article class="story" role="listitem" aria-labelledby="p9">
+          <h4 id="p9">Tribal Spice Blends</h4>
+          <p>Unique smoked and forest spice mixes.</p>
+        </article>
+
+        <article class="story" role="listitem" aria-labelledby="p10">
+          <h4 id="p10">Cultural Experience Kits</h4>
+          <p>DIY kits to learn Sohrai painting, stories, and recipes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="stories" aria-labelledby="storiesHeading" class="stories">
+      <h3 id="storiesHeading" style="font-family:Merriweather, serif;font-size:22px;margin-bottom:12px">Stories from the Tribe</h3>
+      <div class="story-list" role="list">
+        <article class="story" role="listitem"><h4>From Forest to Jar</h4><p>A day with a honey-forager: traditional methods and community share.</p></article>
+        <article class="story" role="listitem"><h4>Sohrai: Paintings of the Harvest</h4><p>Women artists keep the Sohrai tradition alive—here's how.</p></article>
+        <article class="story" role="listitem"><h4>Re-weaving the Loom</h4><p>How tribal weavers are reviving patterns and earning fair prices.</p></article>
+      </div>
+    </section>
+
+    <section id="join" aria-labelledby="joinHeading" class="join">
+      <div>
+        <h3 id="joinHeading">Join the Tribe</h3>
+        <p class="small">Sign up for stories, artisan drops, and early access to product launches.</p>
+      </div>
+      <form action="https://example.com/subscribe" method="post" onsubmit="alert('This is a demo form. Replace action URL to use live.');return false;" aria-label="Join the Tribe newsletter form">
+        <label for="email" class="small" style="display:none">Email</label>
+        <input type="email" id="email" name="email" placeholder="your.email@example.com" required aria-required="true" />
+        <input type="submit" value="Join" />
+      </form>
+    </section>
+
+    <section id="contact" aria-labelledby="contactHeading" style="padding:26px 0">
+      <h3 id="contactHeading">Contact</h3>
+      <p class="small">For partnerships, wholesale, or social initiatives: <strong>info@tribalhood.example</strong></p>
+      <address class="small" style="margin-top:8px">The Tribal Hood — Community Partnerships, Jharkhand (office)</address>
+    </section>
+
+  </main>
+
+  <footer role="contentinfo">
+    <div class="small">© <span id="year"></span> The Tribal Hood — All rights reserved</div>
+    <div class="small">Made with ❤ — Sohrai inspired design</div>
+  </footer>
+</div>
+
+<script>
+  // small script: update year & basic keyboard focus improvements
+  document.getElementById('year').textContent = new Date().getFullYear();
+  // Enable basic keyboard focus outlines in a11y-friendly way
+  document.body.addEventListener('keyup', function(e){
+    if(e.key === 'Tab') document.documentElement.classList.add('show-focus');
+  }, {once:true});
+</script>
+</body>
+</html>
